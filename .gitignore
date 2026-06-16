@@ -1,0 +1,22 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Node
+node_modules/
+
+# Build artifacts
+dist/
+build/
+coverage/
+
+# Env
+.env
+.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# Logs
+*.log
